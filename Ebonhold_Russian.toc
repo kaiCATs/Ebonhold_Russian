@@ -1,0 +1,15 @@
+## Interface: 30300
+## Title: Ebonhold — Древо талантов, эхо, экипировка и задания
+## Notes: Русский перевод Древа талантов, эха, экипировки и заданий Ebonhold.
+## Version: 0.11
+## Dependencies: ProjectEbonhold
+## SavedVariables: EbonholdRU_Config
+TreeLocale.lua
+EchoLocale.lua
+EquipmentLocale.lua
+CallboardCatalog_ruRU.lua
+CallboardLocale.lua
+QuestLocale_ruRU.lua
+QuestItems_ruRU.lua
+QuestTranslation.lua
+Ebonhold_Russian.lua
